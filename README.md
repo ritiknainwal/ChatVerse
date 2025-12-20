@@ -1,2 +1,4 @@
 # MultiLLM-Chat-API
-A scalable multi-provider chatbot backend with persistent chat history.
+
+A Flask-based backend that supports multiple LLM providers (OpenAI, Ollama), stores chat history in MySQL, and exposes clean REST APIs for conversational AI applications.
+
